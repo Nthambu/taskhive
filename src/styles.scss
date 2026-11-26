@@ -1,0 +1,182 @@
+// TaskHive theme: deep indigo + honey amber on a soft neutral canvas.
+:root {
+  --th-ink: #14172f;
+  --th-ink-soft: #5b6078;
+  --th-bg: #f5f6fb;
+  --th-surface: #ffffff;
+  --th-line: #e4e6f1;
+  --th-primary: #4f46e5;
+  --th-primary-dark: #3730a3;
+  --th-primary-soft: #eceafd;
+  --th-amber: #f59e0b;
+  --th-amber-soft: #fff4d9;
+  --th-green: #12805c;
+  --th-green-soft: #dcf5ec;
+  --th-red: #c2371f;
+  --th-red-soft: #fde7e2;
+  --th-radius: 16px;
+  --th-shadow: 0 1px 2px rgba(20, 23, 47, 0.04), 0 8px 24px rgba(20, 23, 47, 0.06);
+
+  --bs-body-bg: var(--th-bg);
+  --bs-body-color: var(--th-ink);
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --bs-primary: var(--th-primary);
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-link-color: var(--th-primary);
+  --bs-link-hover-color: var(--th-primary-dark);
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--th-bg);
+  color: var(--th-ink);
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}
+
+.muted {
+  color: var(--th-ink-soft);
+}
+
+// ---- Surfaces ------------------------------------------------------------
+.th-card {
+  background: var(--th-surface);
+  border: 1px solid var(--th-line);
+  border-radius: var(--th-radius);
+  box-shadow: var(--th-shadow);
+  padding: 1.25rem;
+}
+
+.th-card-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--th-ink-soft);
+  margin-bottom: 0.35rem;
+}
+
+.th-stat {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.th-page-head {
+  margin-bottom: 1.5rem;
+
+  h1 {
+    font-size: 1.6rem;
+    margin: 0;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: var(--th-ink-soft);
+  }
+}
+
+// Wallet hero card
+.th-wallet {
+  background: linear-gradient(135deg, #312e81 0%, #4f46e5 60%, #6d63f5 100%);
+  color: #fff;
+  border-radius: 22px;
+  padding: 1.6rem;
+  box-shadow: 0 16px 40px rgba(79, 70, 229, 0.28);
+
+  .amount {
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+  }
+
+  .label {
+    opacity: 0.8;
+    font-size: 0.85rem;
+  }
+}
+
+// Chips
+.th-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--th-primary-soft);
+  color: var(--th-primary-dark);
+
+  &.amber { background: var(--th-amber-soft); color: #8a5a00; }
+  &.green { background: var(--th-green-soft); color: var(--th-green); }
+  &.red { background: var(--th-red-soft); color: var(--th-red); }
+}
+
+.th-pay {
+  font-weight: 700;
+  color: var(--th-green);
+}
+
+// Task content blocks
+.th-quote {
+  background: #f8f9fe;
+  border: 1px solid var(--th-line);
+  border-left: 4px solid var(--th-primary);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  white-space: pre-wrap;
+
+  .who {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--th-ink-soft);
+    margin-bottom: 0.3rem;
+  }
+}
+
+.th-empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--th-ink-soft);
+
+  i {
+    font-size: 2rem;
+    color: var(--th-primary);
+    opacity: 0.6;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+}
+
+// Make PrimeNG controls fill their column in forms
+.p-inputtext,
+.p-textarea,
+.p-inputnumber,
+.p-inputnumber-input {
+  width: 100%;
+}
+
+label.th-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.th-error {
+  color: var(--th-red);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
