@@ -1,5 +1,6 @@
 import type { Routes } from '@angular/router';
 import { authGuard, guestGuard, roleGuard } from './core/http';
+import { ForgotPassword } from './pages/forgot-password/forgot-password';
 
 export const routes: Routes = [
   {
@@ -16,6 +17,10 @@ export const routes: Routes = [
     path: 'register',
     canActivate: [guestGuard],
     loadComponent: () => import('./pages/auth').then((m) => m.RegisterPage),
+  },
+  {
+    path:'forgot-password',
+    component:ForgotPassword
   },
   {
     path: 'app',

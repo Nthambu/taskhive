@@ -180,3 +180,9 @@ label.th-label {
   font-size: 0.85rem;
   margin-top: 0.25rem;
 }
+  :host { display:grid; place-items:center; min-height:100vh; padding:1.5rem;
+    background: radial-gradient(1200px 500px at 10% -10%, #e0defc 0%, transparent 60%), var(--th-bg); }
+  .box { width:100%; max-width:430px; }
+  .brand { display:flex; align-items:center; justify-content:center; gap:.6rem; font-weight:800; font-size:1.35rem; color:var(--th-ink); margin-bottom:1.25rem; }
+  .logo { width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg,#f59e0b,#fbbf24); color:#14172f; display:grid; place-items:center; }
+

@@ -33,6 +33,9 @@ const AUTH_STYLES = `
             <label class="th-label" for="password">Password</label>
             <input pInputText id="password" type="password" formControlName="password" autocomplete="current-password" />
           </div>
+            <div class="d-flex justify-content-end">
+ <a routerLink="/forgot-password">Forgot password?</a>
+          </div>
           @if (error()) { <div class="th-error">{{ error() }}</div> }
           <p-button type="submit" label="Sign in" [loading]="busy()" [disabled]="form.invalid" styleClass="w-100" />
         </form>

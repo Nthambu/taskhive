@@ -9,4 +9,4 @@
  * Get a key at https://primeui.dev/licenses, paste it below, and confirm you are
  * eligible for the licence you choose. Verification happens offline in the browser.
  */
-export const PRIMENG_LICENSE_KEY = '';
+export const PRIMENG_LICENSE_KEY = 'eyJpZCI6Ijg5YTRlZjI4LWEzMGYtNDNjNi1hYzJiLTdkN2E4ZjNlN2U5MSIsInByb2R1Y3QiOiJwcmltZXVpIiwidGllciI6ImNvbW11bml0eSIsInR5cGUiOiJkZXYiLCJpYXQiOjE3OTU4NzMzNzYsImV4cCI6MTgyNzQwOTM3Nn0.CizjPEt2Mm7aBvCqQ88Cy0zhfTZPgXCmE8T6_kkZN5p2rjms0nNCNKrdo-PZ9C6yC_57rv0SRZxgIIjxD5mQBg';
